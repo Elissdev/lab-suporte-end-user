@@ -27,6 +27,7 @@ Status: 0 de 6 concluídos. Vou trocando esse número conforme fecho cada um.
 chamados/    um arquivo por atendimento, com print, diagnóstico e solução
 evidencias/  prints e capturas de tela
 pop/         o artigo de base de conhecimento que saiu de cada chamado
+RUNBOOK.md   ordem de execução, comandos e o que capturar em cada chamado
 ```
 
 Nome do print: `evidencias/01-antes.png` e `evidencias/01-depois.png`.
@@ -44,10 +45,10 @@ ou cliente. Os usuários e os chamados desse repositório são fictícios.
 
 ## Pendências
 
-- [ ] chamados 01, 03, 04 e 05
-- [ ] chamados 02 e 06
+- [ ] executar os chamados 01, 03, 04 e 05
+- [ ] executar os chamados 02 e 06
 - [ ] subir os prints em evidencias/
-- [ ] escrever os POPs
+- [ ] escrever os POPs 04, 05 e 06 (01, 02 e 03 já estão em `pop/`)
 - [ ] atualizar o status aqui
 
 ## Ambiente

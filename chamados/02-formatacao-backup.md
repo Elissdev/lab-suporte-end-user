@@ -51,4 +51,8 @@ a preencher
 
 ## POP
 
-`pop/02-pop.md` (a escrever)
+[pop/02-pop.md](../pop/02-pop.md), formatação com backup e restauração.
+
+## Execução
+
+Comandos e o que capturar em [RUNBOOK.md](../RUNBOOK.md#chamado-02-formatação-com-backup).
