@@ -1,0 +1,9 @@
+# binários grandes de evidência
+evidencias/**/*.mp4
+evidencias/**/*.mov
+*.iso
+*.vdi
+*.ova
+# nunca versionar dado de usuário real
+evidencias/**/*-real.*
+.env
