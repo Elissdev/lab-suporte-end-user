@@ -2,6 +2,10 @@
 
 Prática de suporte N1 feita em máquina virtual, com cada atendimento registrado como chamado.
 
+Este repositório está em andamento: os 6 chamados estão escritos e com POP, mas ainda não foram
+executados. O que está aqui hoje é o roteiro e o material de estudo, não evidência de prática. O
+status de cada chamado só muda depois da execução, com print e tempo real.
+
 Montei esse lab para cobrir o que não apareceu no meu dia a dia de QA em software: impressora,
 formatação, permissão de rede e inventário de ativo. São as perguntas que mais caem em entrevista
 de Service Desk e até agora eu respondia com teoria.
